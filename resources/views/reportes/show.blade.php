@@ -17,7 +17,7 @@
         <p class="text-muted mb-0">{{ $periodo }}</p>
     </div>
     @if($exportable)
-        <a class="btn btn-wing" href="{{ route('reportes.pdf', ['tipo' => $tipo] + ($esDiario ? ['fecha' => $desde] : ['desde' => $desde, 'hasta' => $hasta])) }}">
+        <a class="btn btn-wing" href="{{ route('reportes.pdf', ['tipo' => $tipo] + ($esDiario ? ['fecha' => $desde] : ['desde' => $desde, 'hasta' => $hasta]), absolute: false) }}">
             <i class="bi bi-file-earmark-pdf"></i> Descargar PDF
         </a>
     @endif

@@ -120,7 +120,8 @@ class OperacionRestauranteTest extends TestCase
             'mesero_id' => $mesera->id, 'producto_id' => $alitas->id,
         ]))->assertOk()->assertSee('Mesera de prueba')->assertSee('$135.00');
 
-        $this->get(route('reportes.show', 'ventas-diarias'))->assertOk()->assertSee('Tarjeta')->assertSee('Alitas')->assertSee('$135.00');
+        $this->get(route('reportes.show', 'ventas-diarias'))->assertOk()->assertSee('Tarjeta')->assertSee('Alitas')->assertSee('$135.00')
+            ->assertSee('href="/reportes/ventas-diarias/pdf?fecha=2026-12-11"', false);
         $this->get(route('reportes.show', 'productos-mas-vendidos'))->assertOk()->assertSee('Unidades vendidas')->assertSee('Bebida');
         $this->get(route('reportes.show', 'inventario'))->assertOk()->assertSee('Stock bajo')->assertSee('0.250 kg');
         $this->get(route('reportes.show', 'ventas-por-mesero'))->assertOk()
