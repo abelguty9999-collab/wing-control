@@ -256,7 +256,7 @@
 
                 <i class="bi bi-person-circle fs-4 text-muted"></i>
 
-                <form action="{{ route('logout') }}" method="POST" class="mb-0">
+                <form action="{{ route('logout', absolute: false) }}" method="POST" class="mb-0">
                     @csrf
                     <button type="submit" class="btn btn-outline-secondary btn-sm"
                             title="Cerrar sesión">
