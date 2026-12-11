@@ -1,0 +1,4 @@
+
+ INFO Migration [C:\Users\abelg\wing-control\database\migrations\2026_12_10_201947_create_pedidos_table.php] created successfully. 
+
+EXIT:0

@@ -1,0 +1,4 @@
+
+ INFO Migration [C:\Users\abelg\wing-control\database\migrations\2026_12_10_201953_create_movimientos_inventario_table.php] created successfully. 
+
+EXIT:0
